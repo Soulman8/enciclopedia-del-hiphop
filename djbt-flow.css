@@ -1,0 +1,182 @@
+body{
+
+
+ margin: 0px ; 
+background:url(media/imagendj.jpg);
+	background-position: center;
+	background-repeat:repeat ;
+	background-size: 380px;
+
+
+}
+
+.pd1{
+
+       margin: 10px;
+	background-color: orange;
+	color: black;
+	font-size: 22px;
+	opacity: .9;
+}
+
+
+.h1djing{
+
+       margin: 0 10px;
+       border-radius:100px ;
+	font-size: 24px;
+	text-decoration: none;
+    padding: 5px 15px;
+	background-color:black ;
+	color: orange;
+	display: inline-block;
+
+	
+	
+}
+
+.Inicio{
+	margin: 0 10px;
+       border-radius:100px ;
+	font-size: 18px;
+	text-decoration: none;
+    padding: 5px 15px;
+	background-color:black ;
+	color: white;
+	display: inline-block;
+	
+}
+
+.Inicio:hover {
+
+	background-color: #575758 ;
+	/* style */
+}
+
+
+
+
+
+.cuenta{
+       margin: 0 10px;
+       border-radius:100px ;
+	font-size: 18px;
+	text-decoration: none;
+    padding: 5px 15px;
+	background-color:black ;
+	color: white;
+	display: inline-block;
+}
+
+.cuenta:hover {
+	background-color: #575758 ;
+	/* style */
+}
+
+
+.videos{
+     margin: 0 10px;
+       border-radius:100px ;
+	font-size: 18px;
+	text-decoration: none;
+    padding: 5px 15px;
+	background-color:black ;
+	color: white;
+	display: inline-block;
+}
+
+.videos:hover {
+
+	background-color: #575758 ;
+	/* style */
+}
+
+
+.Rap{
+
+	margin: 0 10px;
+       border-radius:100px ;
+	font-size: 18px;
+	
+    padding: 5px 15px;
+	background-color:yellow;
+	color: black;
+	
+}
+
+.Rap:hover {
+
+	background-color:#F4F189 ;
+}
+
+
+.production{
+
+	margin: 0 10px;
+       border-radius:100px ;
+	font-size: 18px;
+	
+    padding: 5px 15px;
+	background-color: orangered;
+	color: black;
+	
+}
+
+.production:hover {
+
+	background-color: #FCB160 ;
+	/* style */
+}
+
+
+.Break-Dancer{
+
+	margin: 0 10px;
+       border-radius:100px ;
+	font-size: 18px;
+
+    padding: 5px 15px;
+	background-color: dodgerblue;
+	color: black;
+
+	}
+
+.Break-Dancer:hover {
+	
+background-color:#A4E6FC  ;
+
+}
+
+
+	.sect2dj{
+
+background-color: black;
+color: orange;
+opacity: 8;
+margin: 10px;
+
+
+	}
+
+.h2sieres{
+
+	font-size: 25px;
+}
+
+.h2esto{
+
+	font-size: 25px;
+}
+
+.bla1{
+         margin: 0px;
+    padding: 25px 524px;
+	background-color: #BC6400 ;
+	display: inline-block;
+}
+
+.padjbt{
+        
+        margin: 10px;
+	font-size: 22px;
+}
